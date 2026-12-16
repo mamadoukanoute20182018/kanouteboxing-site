@@ -134,3 +134,9 @@ footer .footerBrand small{font:700 9px 'DM Sans',sans-serif;letter-spacing:2px;c
 @media(prefers-reduced-motion:reduce){
  .heroContent .eyebrow,.heroContent h1,.heroContent>p,.heroActions,.heroStamp{opacity:1!important;animation:none!important}
 }
+
+/* Signature agence MKN Studio */
+.madeBy{display:inline-flex;align-items:center;gap:7px;color:#9a9690;letter-spacing:.5px;text-transform:none;white-space:nowrap;transition:opacity .2s}
+.madeBy img{height:18px;width:auto;display:block}
+.madeBy:hover{opacity:.55}
+@media(max-width:850px){footer>a:last-child{order:2}.madeBy{order:4;width:100%;justify-content:center;margin-top:2px}}
