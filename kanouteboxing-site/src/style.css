@@ -144,3 +144,24 @@ footer .footerBrand small{font:700 9px 'DM Sans',sans-serif;letter-spacing:2px;c
 /* Lien WhatsApp contact (sans numéro) */
 .waContact{display:inline-flex;align-items:center;gap:9px}
 .waContact svg{color:#25D366;flex:none}
+
+
+/* ===== v6.3 : lisibilité mobile ===== */
+@media(max-width:850px){
+ /* Rond décoratif masqué : il recouvrait le bouton « Cours en groupe » */
+ .heroStamp{display:none}
+ .btn,.nav,.sectionLabel,.courseNo,.textLink,.priceNote>a,.detail small,.insta small,.imageTag small,.reviewCard footer span,.galleryItem span,footer,footer .footerBrand small{font-size:12px}
+ .courseBody ul,.priceNote p{font-size:14px}
+ .heroFoot{font-size:12px;letter-spacing:1px}
+ .coachStats span{font-size:12px;letter-spacing:.8px;color:#666}
+}
+@media(max-width:480px){
+ .eyebrow{font-size:12px}
+ .coachStats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+}
+@media(max-width:360px){
+ .intro h2{font-size:44px}
+ .courseCard{padding:28px 20px}
+ .courseBody .btn{padding:0 14px}
+ .courseBody .btn b{margin-left:8px}
+}
