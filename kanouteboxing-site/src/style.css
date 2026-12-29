@@ -165,3 +165,7 @@ footer .footerBrand small{font:700 9px 'DM Sans',sans-serif;letter-spacing:2px;c
  .courseBody .btn{padding:0 14px}
  .courseBody .btn b{margin-left:8px}
 }
+
+/* Tarif du cours privé */
+.courseBody .coursePrice{margin:0 0 22px;font-size:15px}
+.coursePrice strong{font:600 32px 'Oswald',sans-serif;color:#fff;margin-right:4px}
